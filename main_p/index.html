@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Simple HTML Page</title>
+    <style>
+        :root{--bg:#fff;--muted:#6b7280;--accent:#0ea5a4}
+        html,body{height:100%}
+        body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;background:var(--bg);color:#111;display:flex;flex-direction:column;min-height:100vh}
+        header,footer{background:#f3f4f6;padding:1rem 0;text-align:center}
+        main{flex:1;padding:2rem}
+        .container{max-width:900px;margin:0 auto;padding:0 1rem}
+        a{color:var(--accent);text-decoration:none}
+        small{color:var(--muted)}
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Welcome</h1>
+            <p><small>A minimal starter page</small></p>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <p>This is a simple HTML file. Edit and expand it as needed.</p>
+            <ul>
+                <li>Open this file in your browser to preview.</li>
+                <li>Save changes and refresh to see updates.</li>
+            </ul>
+            <p><a href="https://developer.mozilla.org/" target="_blank" rel="noopener">MDN Web Docs</a> — great reference for HTML, CSS, and JS.</p>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <small>&copy; 2025</small>
+        </div>
+    </footer>
+
+    <script>
+        // Simple script to confirm the page loaded
+        console.log('Simple HTML page loaded');
+    </script>
+</body>
+</html>
